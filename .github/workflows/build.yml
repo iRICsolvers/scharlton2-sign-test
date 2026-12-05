@@ -53,6 +53,7 @@ jobs:
         path: ${{env.WORK_DIR}}
 
     - name: Checkout online_update repo
+      if: ${{ False }}
       uses: actions/checkout@v7
       with:
         repository: i-RIC/online_update_v4
@@ -293,9 +294,9 @@ jobs:
         git add -A
         git status
 
-    - name: Commit and push branch
-      uses: actions-js/push@master
-      with:
-        github_token: ${{secrets.ONLINE_UPDATE_TOKEN}}
-        repository: ${{env.ONLINE_UPDATE_REPO}}
-        directory: online_update_v4
+    # - name: Commit and push branch
+    #   uses: actions-js/push@master
+    #   with:
+    #     github_token: ${{secrets.ONLINE_UPDATE_TOKEN}}
+    #     repository: ${{env.ONLINE_UPDATE_REPO}}
+    #     directory: online_update_v4
