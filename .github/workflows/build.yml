@@ -53,7 +53,7 @@ jobs:
         path: ${{env.WORK_DIR}}
 
     - name: Checkout online_update repo
-      if: ${{ False }}
+      if: ${{ false }}
       uses: actions/checkout@v7
       with:
         repository: i-RIC/online_update_v4
