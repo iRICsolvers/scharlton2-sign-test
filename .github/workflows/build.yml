@@ -4,6 +4,7 @@ on:
     branches:
       - main
       - master
+      - master-test
 env:
   # online_update src directory
   ONLINE_UPDATE_DEV_SRC_DIR: online_update_v4\dev_v4_src
