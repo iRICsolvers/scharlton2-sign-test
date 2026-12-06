@@ -212,7 +212,7 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: install
-        path: install
+        path: ${{env.WORK_DIR}}/install
 
     - name: Prepare data for dev
       if: ${{ env.STATUS == 'public' || env.STATUS == 'develop' }}
