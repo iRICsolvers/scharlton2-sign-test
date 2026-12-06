@@ -208,6 +208,12 @@ jobs:
         path: ${{ runner.temp }}/signing-report
         if-no-files-found: ignore
 
+    - name: Upload install
+      uses: actions/upload-artifact@v4
+      with:
+        name: install
+        path: install
+
     - name: Prepare data for dev
       if: ${{ env.STATUS == 'public' || env.STATUS == 'develop' }}
       shell: pwsh
